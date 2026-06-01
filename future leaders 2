@@ -34328,6 +34328,683 @@ Tu auras eu le temps de réfléchir aux priorités
 
 💪 Pourquoi cette stratégie te servira PARTOUT dans ta vie
 Ce que tu apprends ici :
+use readme.md and give me a simple summary of it
+
+
+Le fichier README.md ne contient pas une vraie documentation de projet. C'est en réalité un export de conversations de chat (avec Kiro/Claude) collé dans le README.
+Résumé du README.md
+Le README.md de votre projet FDS n'est pas un README classique décrivant le code. Il contient un long historique de discussions (en français, anglais et darija) documentant le lancement et la gestion de votre communauté étudiante Future Leaders. Le fichier fait plus de 53 000 lignes.
+Voici les points clés abordés dans ces conversations :
+
+Communauté Future Leaders : deux groupes WhatsApp (ISMM Tétouan ~62 membres, et FAC ~241 membres convertis depuis "Commerce et Marketing FAC"), un Instagram @futureleaders.official, et une bibliothèque de ressources sur Google Drive.
+Service de correction de CV : lancement d'un service payant (30-50 DH, paiement via CashPlus), premier client obtenu en 3h, devenu ambassadeur.
+Stratégie réseaux sociaux : connecter LinkedIn → Instagram → WhatsApp en entonnoir, utiliser Linktree, poster avec régularité, et recycler le contenu entre plateformes.
+Planning de contenu hebdomadaire : Lundi (entreprise de la semaine), Mercredi (conseil CV), Vendredi (offre de stage), Dimanche (résumé).
+Outils créés : modèle CV (Google Docs), PDF "Top 10 plateformes emploi Maroc", posts LinkedIn/Instagram, messages de recrutement d'admins et d'ambassadeurs.
+
+Recommandation
+Ce contenu de chat n'a pas sa place dans un README.md, qui devrait normalement décrire le projet/code et comment l'utiliser. Voulez-vous que je :
+
+Réécrive un vrai README propre décrivant le projet Future Leaders (mission, ressources, liens), et déplace l'historique de chat dans un fichier séparé comme conversations.md ?
+Ou simplement crée un README court et professionnel ?
+
+Dites-moi et je prépare le commit.
+
+
+Réécrive un vrai README propre décrivant le projet Future Leaders (mission, ressources, liens), et déplace l'historique de chat dans un fichier séparé comme conversations.md ?
+
+
+Je vais d'abord vérifier la taille réelle du fichier et lister les fichiers existants pour ne rien écraser par erreur.
+
+
+Le dépôt ne contient que README.md. Le fichier fait ~53 767 lignes, donc je ne peux pas le déplacer intégralement via une lecture complète. La bonne approche : utiliser une opération move pour renommer README.md en conversations.md (préserve tout le contenu sans devoir le relire), puis créer un nouveau README.md propre.
+Création du commit avec les deux actions :
+
+
+Tool create_commit requires approval. Please confirm if you want to proceed.
+
+
+L'action move combinée avec un update du même chemin dans un seul commit pose problème. Je sépare en deux commits : d'abord le déplacement, puis la création du nouveau README.
+
+
+Tool create_commit requires approval. Please confirm if you want to proceed.
+
+
+Déplacement réussi. Maintenant je crée le nouveau README.md propre.
+
+
+Tool create_commit requires approval. Please confirm if you want to proceed.
+
+
+C'est fait ✅
+Deux commits créés sur main :
+
+L'ancien contenu (historique de chat) a été déplacé dans conversations.md sans aucune perte.
+Un nouveau README.md propre décrit maintenant le projet Future Leaders : à propos, mission, ressources, planning hebdomadaire, et liens pour rejoindre la communauté.
+
+Le README renvoie aussi vers conversations.md pour que l'historique reste accessible.
+Quelques détails que vous voudrez peut-être ajuster :
+
+Remplacer le placeholder du lien Google Drive par le vrai lien public quand il est prêt.
+Ajouter le lien d'invitation WhatsApp et la page LinkedIn une fois disponibles.
+
+Voulez-vous que je complète ces liens dans le README ?
+
+
+fait moi un post LinkedIn perso « histoire de lancement » (très fort pour le reach)
+
+
+Post LinkedIn « histoire de lancement »
+Voici un post personnel optimisé pour le reach : storytelling, chiffres concrets, leçon mémorable et CTA qui invite à commenter. Les liens vont en premier commentaire (pas dans le post) pour ne pas brider la portée.
+Le post (prêt à copier-coller)
+
+Copy to clipboard
+Insert at cursor
+Il y a quelques mois, Future Leaders n'était qu'un simple
+groupe WhatsApp avec quelques étudiants.
+
+Aujourd'hui, c'est une communauté de 280+ étudiants. 👇
+
+Je n'avais ni budget, ni équipe, ni "bon moment".
+Juste une conviction : trop d'étudiants talentueux passent
+à côté d'opportunités simplement parce que personne ne
+leur a montré comment s'y prendre.
+
+Alors j'ai commencé. Petit.
+
+→ Un groupe WhatsApp et une bibliothèque de ressources
+   gratuites (CV, stages, LinkedIn).
+→ Une offre de stage partagée chaque vendredi.
+→ Un accord de la direction de l'ISMM pour développer
+   l'initiative.
+→ Des partenariats avec JCI Tétouan & Rotary Titawin.
+
+Et le jour où j'ai lancé mon service d'optimisation de CV :
+premier client en 3 heures. Reparti tellement satisfait
+qu'il est devenu ambassadeur le jour même.
+
+Ce que j'ai appris ?
+
+On attend tous "le bon moment" pour se lancer.
+La vérité : le bon moment n'existe pas.
+
+J'ai commencé avec zéro dirham et un groupe WhatsApp.
+Tout le reste s'est construit en avançant, un message
+à la fois.
+
+Si tu es étudiant et que tu attends d'être "prêt" pour
+lancer ton projet → arrête d'attendre. Commence petit.
+Commence aujourd'hui.
+
+Et toi, quel est le projet que tu repousses depuis trop
+longtemps ? 👇
+
+#FutureLeaders #Maroc #Étudiants #Entrepreneuriat
+#StageMaroc #ISMM #Tétouan #Leadership
+
+Premier commentaire (à coller juste après publication)
+
+Copy to clipboard
+Insert at cursor
+📌 Pour rejoindre Future Leaders (100% gratuit) :
+
+📁 Ressources : [lien Drive]
+📸 Instagram : @futureleaders.official
+💬 Communauté WhatsApp : [lien WhatsApp]
+
+Et si tu veux optimiser ton CV → DM "CV" 📩
+
+3 conseils avant de poster
+
+Timing ⏰ : publie un mardi ou mercredi, 8h-10h ou 17h-19h (pics LinkedIn au Maroc). Si tu as posté ton autre post « CV » récemment, attends 24-48h pour ne pas diviser ta portée.
+Première heure : réponds à chaque commentaire avec une question, et demande à 2-3 alliés (Farouk) de commenter tôt (un commentaire vaut 5x un like).
+Cohérence : j'ai gardé 280+ comme chiffre. Utilise le même partout.
+
+Veux-tu une version courte (5-6 lignes pour ceux qui scrollent vite), ou que je remplisse le commentaire avec tes vrais liens Drive/WhatsApp ?
+
+
+donc j'ai repondu a le post de abdelmalik saadi:ASCIC2026: The African Smart Cities & Innovation Congress
+“Intelligent Transformation: Leveraging Digital Technologies for Sustainable Governance”
+October 27 - 29, 2026
+ Laâyoune , Morocco
+ https://www.ascic.org
+Welcome to the African Smart Cities & Innovation Congress 2026 will take place in the city of Laâyoune, a vibrant symbol of the Moroccan Kingdom’s development strategy in its Southern Provinces, during October 27–29, 2026. The city represents a dynamic environment where forward-looking urban development meets advanced digital technologies. This major international event will serve as a strategic platform to showcase pioneering initiatives in smart cities, digital governance, and urban innovation.
+From IoT, AI, big data, and 5G technologies to interdisciplinary perspectives across all scientific fields, the Congress will bring together policymakers, technology experts, industry leaders, researchers, startups, civil society actors, innovators, and PhD students. Together, they will explore forward-thinking initiatives designed to shape the cities of tomorrow. With the growing need for sustainable and inclusive urban development, this congress provides a unique opportunity to exchange knowledge, address emerging challenges, and build new international collaborations.
+Join us for three days of inspiring experiences, featuring visionary keynote speeches, interactive panels, and presentations of proven projects and successful case studies. The event will offer valuable opportunities for networking, partnerships, and the sharing of innovative ideas that will influence the future of smart and sustainable urban ecosystems across Africa and beyond.
+The conference will cover a wide spectrum of topics including, but not limited to:
+
+
+Copy to clipboard
+Insert at cursor
+   Smart Governance and Digital Transformation
+
+
+
+Copy to clipboard
+Insert at cursor
+   Artificial Intelligence for Smart Cities
+
+
+
+Copy to clipboard
+Insert at cursor
+   Internet of Things (IoT) and Urban Connectivity
+
+
+
+Copy to clipboard
+Insert at cursor
+   Big Data, Urban Analytics and Decision Support
+
+
+
+Copy to clipboard
+Insert at cursor
+   Smart Mobility and Intelligent Transportation Systems
+
+
+
+Copy to clipboard
+Insert at cursor
+   Smart Energy and Sustainable Infrastructure
+
+
+
+Copy to clipboard
+Insert at cursor
+   Smart Environment and Climate Resilience
+
+
+
+Copy to clipboard
+Insert at cursor
+   Cybersecurity and Data Protection in Smart Cities
+
+
+
+Copy to clipboard
+Insert at cursor
+   Digital Economy, Innovation and Smart Entrepreneurship
+
+
+
+Copy to clipboard
+Insert at cursor
+   Smart Society, Education and Digital Inclusion 
+
+
+
+Copy to clipboard
+Insert at cursor
+   Smart Health and Digital Public Services
+
+
+
+Copy to clipboard
+Insert at cursor
+   Governance, Policy and International Cooperation for Smart Cities par ceci:Merci pour ce partage 🙏
+
+
+
+ Je vais le partager dans Future Leaders avec votre 
+permission ?
+— Mehdi, Future Leaders ▪ et il m'ont repondu a mon comentaire par ceci:oui Merci beaucoup ,est ce qu'il y a une chance que je peux faire une collaboration avec eux
+
+
+Bonne nouvelle, et excellente intuition de demander une collaboration. 🔥 Mais soyons stratégiques sur comment l'aborder, parce que c'est un congrès international académique/institutionnel, pas un groupe étudiant.
+La réalité d'abord
+Une « collaboration » directe Future Leaders × ASCIC2026 en tant que partenaire officiel est ambitieuse à ce stade (eux = congrès international avec policymakers, chercheurs, PhD ; vous = communauté étudiante naissante). Mais il existe plusieurs angles réalistes et gagnants :
+
+Partenaire de communication étudiant : vous relayez l'événement auprès des étudiants marocains, ils vous citent comme communauté relais. Le plus facile à obtenir.
+Mobilisation étudiante / bénévoles : proposer Future Leaders comme canal pour recruter des étudiants volontaires ou participants.
+Couverture de l'événement : créer du contenu (posts, résumés) sur le congrès pour votre communauté.
+Vous-même comme participant : en tant qu'étudiant en Data Science/BI, les thèmes (IA, Big Data, Smart Governance) collent parfaitement à votre profil.
+
+Réponse à poster maintenant (sous le commentaire)
+Restez sur LinkedIn, ton respectueux, et ouvrez la porte sans en demander trop d'un coup :
+
+Copy to clipboard
+Insert at cursor
+Avec plaisir, et merci pour votre confiance 🙏
+
+Justement, je serais honoré d'explorer une éventuelle
+collaboration : Future Leaders fédère 280+ étudiants
+marocains, et plusieurs thèmes du congrès (IA, Big Data,
+Smart Governance) résonnent fortement avec eux.
+
+Future Leaders pourrait être un relais étudiant pour faire
+connaître ASCIC2026 et mobiliser les jeunes autour de ces
+sujets. Seriez-vous ouvert à un court échange à ce sujet ?
+
+— Mehdi, Future Leaders
+
+Ensuite : passez en message privé (c'est là que ça se joue)
+Les vraies collaborations se nouent en DM, pas en commentaire public. Une fois sa réponse positive, envoyez un message privé structuré :
+
+Copy to clipboard
+Insert at cursor
+Bonjour [Prénom],
+
+Merci encore pour votre ouverture concernant ASCIC2026 🙏
+
+Je me présente brièvement : je suis Mehdi Nejjar, étudiant
+en BI & Data Science (ISMM Tétouan) et fondateur de Future
+Leaders, une communauté de 280+ étudiants marocains autour
+des stages, du développement professionnel et de l'innovation.
+
+Je vois trois façons concrètes dont nous pourrions collaborer :
+
+• Relais étudiant : faire connaître le congrès auprès de
+  notre communauté (WhatsApp, Instagram, LinkedIn).
+• Mobilisation : orienter des étudiants intéressés vers les
+  inscriptions, le volontariat ou les sessions ouvertes.
+• Contenu : couvrir l'événement pour sensibiliser les jeunes
+  aux smart cities et à la gouvernance numérique.
+
+Seriez-vous disponible pour un court appel ou échange afin
+d'en discuter ? Je m'adapte à votre agenda.
+
+Bien à vous,
+Mehdi Nejjar — Fondateur, Future Leaders
+
+Pourquoi cette approche marche
+
+Vous donnez avant de demander : vous offrez de la visibilité (relais, mobilisation) au lieu de seulement demander un partenariat.
+Vous restez crédible : un objectif modeste et atteignable inspire plus confiance qu'une demande de partenariat officiel prématurée.
+Vous ouvrez plusieurs portes : même si la « collaboration » formelle ne se fait pas, vous pouvez en sortir avec un contact précieux, une mention, ou une participation au congrès, ce qui renforce énormément votre CV et la crédibilité de Future Leaders.
+
+Voulez-vous que je prépare aussi le post Future Leaders (WhatsApp/Instagram) pour relayer l'événement à vos membres, ou une version courte du message privé ?
+
+
+non tu n'as pas compris donc voici toute la discussion:Université Abdelmalek Essaâdi Tétouan
+29 484 abonnés
+1 mois •  
+ASCIC2026: The African Smart Cities & Innovation Congress
+“Intelligent Transformation: Leveraging Digital Technologies for Sustainable Governance”
+October 27 - 29, 2026
+ Laâyoune , Morocco
+ https://www.ascic.org
+Welcome to the African Smart Cities & Innovation Congress 2026 will take place in the city of Laâyoune, a vibrant symbol of the Moroccan Kingdom’s development strategy in its Southern Provinces, during October 27–29, 2026. The city represents a dynamic environment where forward-looking urban development meets advanced digital technologies. This major international event will serve as a strategic platform to showcase pioneering initiatives in smart cities, digital governance, and urban innovation.
+From IoT, AI, big data, and 5G technologies to interdisciplinary perspectives across all scientific fields, the Congress will bring together policymakers, technology experts, industry leaders, researchers, startups, civil society actors, innovators, and PhD students. Together, they will explore forward-thinking initiatives designed to shape the cities of tomorrow. With the growing need for sustainable and inclusive urban development, this congress provides a unique opportunity to exchange knowledge, address emerging challenges, and build new international collaborations.
+Join us for three days of inspiring experiences, featuring visionary keynote speeches, interactive panels, and presentations of proven projects and successful case studies. The event will offer valuable opportunities for networking, partnerships, and the sharing of innovative ideas that will influence the future of smart and sustainable urban ecosystems across Africa and beyond.
+The conference will cover a wide spectrum of topics including, but not limited to:
+
+
+Copy to clipboard
+Insert at cursor
+   Smart Governance and Digital Transformation
+
+
+
+Copy to clipboard
+Insert at cursor
+   Artificial Intelligence for Smart Cities
+
+
+
+Copy to clipboard
+Insert at cursor
+   Internet of Things (IoT) and Urban Connectivity
+
+
+
+Copy to clipboard
+Insert at cursor
+   Big Data, Urban Analytics and Decision Support
+
+
+
+Copy to clipboard
+Insert at cursor
+   Smart Mobility and Intelligent Transportation Systems
+
+
+
+Copy to clipboard
+Insert at cursor
+   Smart Energy and Sustainable Infrastructure
+
+
+
+Copy to clipboard
+Insert at cursor
+   Smart Environment and Climate Resilience
+
+
+
+Copy to clipboard
+Insert at cursor
+   Cybersecurity and Data Protection in Smart Cities
+
+
+
+Copy to clipboard
+Insert at cursor
+   Digital Economy, Innovation and Smart Entrepreneurship
+
+
+
+Copy to clipboard
+Insert at cursor
+   Smart Society, Education and Digital Inclusion 
+
+
+
+Copy to clipboard
+Insert at cursor
+   Smart Health and Digital Public Services
+
+
+
+Copy to clipboard
+Insert at cursor
+   Governance, Policy and International Cooperation for Smart Cities
+
+
+
+Afficher la traduction
+Activez pour voir l’image en plus grand.
+Aucune description alternative pour cette image
+Activez pour voir l’image en plus grand.
+likeloveinsightful
+25
+Vous et 24 autres personnes
+2 commentaires
+2 republications
+Réactions
+like
+Lien graphique pour voir le cadre de Youssef Souilah
+like
+Lien graphique pour voir le cadre de Hayat B.
+like
+Lien graphique pour voir le cadre de Oumaima El Attar
+like
+Lien graphique pour voir le cadre de Najlae Allach
+like
+Lien graphique pour voir le cadre de Salima ElGhazaui
+like
+Lien graphique pour voir le cadre de Fouzia ECHAIBI
+like
+Lien graphique pour voir le cadre de Hassania El makoudi
+like
++17
+Photo de Mehdi Nejjar
+like
+J’aime
+Commenter
+Republier
+Envoyer
+Ajouter un commentaire…
+Ouvrir le clavier des émoticônes
+Les plus pertinents est l’ordre actuellement sélectionné
+Les plus pertinents
+Lien graphique pour voir le cadre de Mehdi Nejjar
+Mehdi Nejjar
+ • Vous
+Data Scientist, ISMM| Python, SQL, Excel, SPSS
+5 j
+Merci pour ce partage 🙏
+ Je vais le partager dans Future Leaders avec votre 
+permission ?
+— Mehdi, Future Leaders ▪
+J’aime
+like
+2
+Répondre
+1 réponse
+1 commentaire sur le commentaire de Mehdi Nejjar
+5 impressions
+Voir le profil de Université Abdelmalek Essaâdi Tétouan
+Université Abdelmalek Essaâdi Tétouan
+Auteur
+29 484 abonnés
+14 h
+Mehdi Nejjar oui Merci beaucoup
+J’aime
+like
+1
+Répondre
+Mehdi Nejjar
+
+
+Merci pour le contexte complet, maintenant je comprends. 🙏
+Deux choses importantes que j'avais mal comprises :
+
+Ce n'est pas Abdelmalik Saadi (une personne), c'est la page officielle de l'Université Abdelmalek Essaâdi Tétouan (29 484 abonnés). C'est l'université dont dépend la FAC de Tétouan.
+Ils ont juste dit « oui Merci beaucoup » pour le partage. La question sur la collaboration, c'est vous qui me la posez à moi, pas eux. Ils n'ont rien proposé.
+
+Ma réponse honnête sur la collaboration
+L'université a simplement autorisé le partage, c'est tout. Demander une « collaboration » formelle maintenant, juste après un merci, serait prématuré et risquerait de paraître opportuniste. Mais vous avez un atout énorme : c'est votre propre université (la FAC fait partie de l'UAE), et vous avez maintenant un contact public positif avec elle. C'est une porte qui s'ouvre, pas encore une collaboration.
+Ce que je recommande, étape par étape
+1. D'abord, fermez proprement cet échange public (répondez à leur « oui Merci beaucoup ») :
+
+Copy to clipboard
+Insert at cursor
+Merci à vous 🙏 Je relaie l'information à notre communauté
+d'étudiants dès aujourd'hui. ASCIC2026 est une belle
+opportunité pour les jeunes intéressés par l'IA, la data
+et les smart cities.
+
+— Mehdi, Future Leaders ▪
+
+C'est court, ça respecte leur réponse, et ça vous positionne déjà comme un relais étudiant utile, sans mendier une collaboration.
+2. Partagez réellement le congrès dans vos groupes Future Leaders (vous avez la permission). Ça montre que vous tenez parole, ce qui construit la confiance.
+3. Construisez la relation AVANT de demander quoi que ce soit. Une vraie collaboration se gagne après plusieurs interactions positives, pas dès le premier contact. Pour l'instant, vous êtes « l'étudiant qui a poliment demandé à partager ». Dans quelques semaines, après avoir relayé plusieurs contenus et fait grandir Future Leaders, vous serez « la communauté étudiante active de l'université ».
+Donc, pour répondre directement à votre question
+Oui, il y a une vraie chance de collaboration à terme, parce que c'est votre université et le contact est positif. Mais pas maintenant, et pas via ce commentaire. La bonne séquence : fermez l'échange poliment → partagez le congrès → faites grandir Future Leaders → puis, dans quelques semaines, approchez l'université (idéalement via la FAC ou un professeur allié comme Mme Bouchra) avec une proposition concrète.
+Voulez-vous que je prépare :
+
+Le post de relais ASCIC2026 pour vos groupes WhatsApp/Instagram ?
+Un plan de collaboration à présenter à l'université dans 3-4 semaines (avec des idées concrètes : relais étudiant, mobilisation de volontaires, couverture de l'événement) ?
+
+
+
+non tu n'as pas besion j'ai deja partager le lien du post de linkedindans le canal d'annonces
+
+
+Parfait, c'est encore mieux. ✅ Vous avez déjà tenu parole en partageant le post dans votre canal d'annonces.
+Du coup, la seule chose qui reste utile maintenant, c'est de fermer poliment l'échange public avec l'université en répondant à leur « oui Merci beaucoup ». Ça laisse une bonne dernière impression et garde la porte ouverte pour plus tard :
+
+Copy to clipboard
+Insert at cursor
+Merci à vous 🙏 C'est déjà partagé avec notre communauté
+d'étudiants. ASCIC2026 est une belle opportunité pour les
+jeunes intéressés par l'IA, la data et les smart cities.
+
+— Mehdi, Future Leaders ▪
+
+C'est tout ce dont vous avez besoin pour l'instant. Dites-moi quand vous voulez avancer sur autre chose. 🚀
+
+
+qu'est ce que je dois faire maintenant:Merci pour ce partage 🙏
+ Je vais le partager dans Future Leaders avec votre 
+permission ?
+— Mehdi, Future Leaders ▪
+J’aime
+like
+2
+Répondre
+2 réponses
+2 réponses au commentaire de Mehdi Nejjar
+5 impressions
+Voir le profil de Université Abdelmalek Essaâdi Tétouan
+Université Abdelmalek Essaâdi Tétouan
+Auteur
+29 484 abonnés
+14 h
+Mehdi Nejjar oui Merci beaucoup
+J’aime
+like
+1
+Répondre
+Lien graphique pour voir le cadre de Mehdi Nejjar
+Mehdi Nejjar
+ • Vous
+Data Scientist, ISMM| Python, SQL, Excel, SPSS
+maintenant
+Université Abdelmalek Essaâdi Tétouan Merci à vous 🙏 Je relaie l'information à notre communauté
+d'étudiants dès aujourd'hui. ASCIC2026 est une belle
+opportunité pour les jeunes intéressés par l'IA, la data
+et les smart cities.
+
+
+C'est parfait, vous avez déjà tout fait. ✅
+L'échange est complet et bien clos :
+
+Vous avez demandé la permission poliment ✅
+L'université a dit oui ✅
+Vous avez remercié et confirmé le partage ✅
+Vous avez réellement partagé dans votre canal d'annonces ✅
+
+Vous n'avez rien d'autre à faire sur ce post. Ne sur-commentez pas, ça serait contre-productif.
+Une seule petite action optionnelle pour capitaliser : si quelqu'un de l'université ou un étudiant réagit ou commente votre relais dans les prochaines heures, répondez vite (< 30 min). C'est là que les relations se construisent.
+Pour la suite, restez sur votre plan habituel. Vous êtes lundi mentalement « entreprise de la semaine » ou aujourd'hui c'est un autre jour de votre rythme. Dites-moi quel jour on est et je vous prépare le contenu du jour si vous voulez. 🚀
+
+
+est ce que je luis fait un mesage de relance:[12:07, 25/05/2026] Mehdi Nejjar: Bonjour M. Lamarti,
+J'espère que vous allez bien.
+Je voulais revenir vers vous avec une demande qui me 
+tient à cœur.
+J'anime Future Leaders, une communauté étudiante au 
+Maroc (350+ membres entre WhatsApp, Instagram, et 
+LinkedIn — soutenue par M. le Directeur 🙏).
+Plusieurs professeurs ISMM nous ont déjà partagé un 
+conseil de carrière (Mme Chaimaa Idaomar, M. Debbarh, 
+M. Ali, Mme Intissar...). Leurs messages ont vraiment 
+marqué nos étudiants.
+J'aimerais beaucoup avoir votre regard à votre tour :
+👉 Si vous étiez à ma place aujourd'hui — étudiant 
+2ème année ISMM qui sort diplômé dans 2 mois — 
+qu'est-ce que vous feriez dans les 30 prochains jours 
+pour maximiser vos chances de décrocher un premier 
+emploi ?
+Votre avis serait précieux pour la comm…
+[12:14, 25/05/2026] lamarti mohammed sefian: Ok je t envoyerai qq chose
+Si j oublie tu me rappelle
+[12:41, 25/05/2026] Mehdi Nejjar: Merci infiniment M. Lamarti 🙏
+Aucune urgence — je vous laisse prendre votre temps.
+Et merci de m'autoriser à vous rappeler si besoin, 
+je vous ferai un petit mot si je n'ai rien reçu d'ici 
+quelques jours 🌸
+Très belle journée à vous,
+Mehdi
+
+
+Oui, c'est exactement le bon moment, et il vous a explicitement autorisé à le relancer (« Si j'oublie tu me rappelles »). On est le 1er juin, sa réponse date du 25 mai, donc ~1 semaine s'est écoulée. C'est le timing parfait : ni trop tôt (pas de pression), ni trop tard (avant qu'il oublie complètement).
+Message de relance (prêt à envoyer)
+Le ton doit rester léger, reconnaissant, et surtout lui faciliter la tâche :
+
+Copy to clipboard
+Insert at cursor
+Bonjour M. Lamarti 🙏
+
+J'espère que vous allez bien.
+
+Comme convenu, je me permets ce petit rappel tout doux
+concernant le conseil de carrière 🌸 (aucune urgence,
+vraiment).
+
+Et si c'est plus simple pour vous, même 2-3 phrases en
+réponse à cette question suffisent largement :
+
+👉 Pour un étudiant qui sort diplômé dans 2 mois, quelle
+serait LA chose à faire en priorité pour décrocher un
+premier emploi ?
+
+Merci infiniment pour votre temps et votre soutien 🙏
+
+Belle journée,
+Mehdi
+
+Pourquoi ça marche
+
+Vous rappelez son accord (« comme convenu ») → ce n'est pas vous qui insistez, c'est lui qui vous l'a demandé.
+Vous réduisez l'effort : passer de la question large d'origine à « LA chose à faire » + « 2-3 phrases suffisent ». Un professeur occupé répond beaucoup plus vite à une micro-demande.
+Aucune pression (« aucune urgence ») → préserve la relation même s'il tarde.
+
+Si après cette relance il ne répond toujours pas sous ~1 semaine, n'insistez pas une 3e fois : laissez tomber poliment pour protéger votre image auprès du corps enseignant. Vous avez déjà plusieurs autres profs qui ont contribué (Mme Chaimaa Idaomar, M. Debbarh, M. Ali, Mme Intissar), c'est largement suffisant.
+
+
+comment mieux ameliorer le traffic de mon idee
+
+
+Comment améliorer le trafic de Future Leaders
+Vous avez déjà posé les bases (3 canaux, contenu régulier, ambassadeurs, partenariats). Le vrai levier maintenant n'est pas de « poster plus », c'est de faire circuler votre contenu au-delà de vos propres membres et de transformer chaque interaction en croissance. Voici les actions à plus fort impact, classées par priorité.
+1. Exploitez l'effet réseau institutionnel (votre plus gros levier inexploité)
+Vous venez d'avoir un échange public positif avec l'Université Abdelmalek Essaâdi (29 484 abonnés) et le soutien du directeur ISMM. C'est de l'or pour le trafic.
+
+Demandez à l'ISMM/l'université de partager une fois votre page ou une ressource sur leurs canaux officiels → ça touche des milliers d'étudiants d'un coup, bien plus que 100 posts dans vos groupes.
+Continuez à commenter intelligemment sous les posts de l'université et des profs (pas juste « merci », mais une vraie valeur). Vos commentaires vous exposent à leurs milliers d'abonnés gratuitement.
+
+2. Créez du contenu « partageable » (le carburant de la croissance virale)
+Le trafic organique vient de contenu que les gens veulent envoyer à un ami, pas d'annonces. Créez des ressources autonomes :
+
+PDF lead-magnets : « Top 10 plateformes emploi Maroc », « Modèle CV gratuit », « 50 questions d'entretien ». Une ressource utile circule toute seule entre étudiants.
+Reels Instagram courts (15s) : « 3 erreurs sur ton CV », « LinkedIn en 2026 ». L'algo pousse la vidéo bien plus que les carrousels.
+Mettez toujours votre marque + lien en bio sur chaque ressource → chaque partage ramène du trafic.
+
+3. Fermez la boucle entre vos canaux (entonnoir, pas îles isolées)
+Chaque canal doit renvoyer vers les autres :
+
+LinkedIn (crédibilité, 500+ connexions) → vos posts perso ramènent vers Instagram + WhatsApp via le 1er commentaire.
+Instagram → un seul lien en bio = Linktree regroupant Drive + WhatsApp + LinkedIn + Service CV.
+WhatsApp → créez une Chaîne WhatsApp publique (partageable hors groupe, contrairement à un groupe fermé), idéale pour faire entrer de nouveaux membres.
+
+4. Multipliez les ambassadeurs (vous avez déjà commencé avec Farouk)
+
+Recrutez 3-5 membres actifs comme ambassadeurs officiels : donnez-leur un message tout prêt à transférer dans leurs propres groupes (classe, fac, amis).
+Remerciez-les publiquement → ça donne envie aux autres de le devenir.
+
+5. La règle d'or : régularité > intensité
+Les algorithmes (Instagram, LinkedIn) et la psychologie de groupe récompensent la constance. 1 post utile par jour pendant 30 jours bat 15 posts en 2 jours puis le silence.
+Plan d'action 7 jours (quick wins)
+
+
+
+Jour
+Action
+Canal
+
+
+
+1
+Mettre en place le Linktree (Drive + WhatsApp + LinkedIn + CV)
+Instagram
+
+
+2
+Créer le PDF « Top 10 plateformes emploi Maroc »
+Drive
+
+
+3
+Publier 1 Reel « 3 erreurs CV » (15s)
+Instagram
+
+
+4
+Post LinkedIn perso (votre histoire de lancement)
+LinkedIn
+
+
+5
+Inviter 3 membres à partager dans leurs groupes
+WhatsApp
+
+
+6
+Créer une Chaîne WhatsApp publique + partager le lien
+WhatsApp
+
+
+7
+Demander à l'ISMM/un prof allié de partager une ressource
+Institutionnel
+
+
+Par quoi voulez-vous commencer ? Je peux vous préparer directement le Linktree (structure prête à remplir) ou le PDF lead-magnet, qui sont les deux actions à plus fort effet de levier.
+
+
 
 Demander le STRATÉGIQUE avant le tactique
 RDV en personne >>> messages
